@@ -34,3 +34,6 @@ Android Studio не требуется. Репозиторий содержит 
 
 
 <!-- Build pipeline initialized. -->
+
+
+Сборка APK выполняется через GitHub Actions.
